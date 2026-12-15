@@ -24,8 +24,8 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Claude Code local settings
-.claude/settings.local.json
+# Claude Code files (spec, settings): local only
+/.claude/
 
 # macOS
 .DS_Store
