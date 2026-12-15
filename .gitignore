@@ -1,0 +1,31 @@
+# Real review data (never commit). Only the synthetic sample is tracked.
+/Data/*
+/data/*
+!/Data/synthetic/
+!/data/synthetic/
+
+# Full-text PDFs, wherever they end up
+*.pdf
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Run results
+*.db
+*.sqlite
+*.sqlite3
+
+# Python / uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store
